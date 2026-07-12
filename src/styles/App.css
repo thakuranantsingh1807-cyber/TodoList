@@ -1,0 +1,283 @@
+.app {
+  min-height: 100vh;
+  padding: 40px 20px;
+}
+
+.container {
+  max-width: 800px;
+  margin: auto;
+}
+
+.navbar {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 15px;
+
+  margin-bottom: 40px;
+
+  font-size: 28px;
+}
+
+.todo-input {
+  display: flex;
+  gap: 15px;
+  margin-bottom: 20px;
+}
+
+.todo-input input {
+  flex: 1;
+  padding: 15px;
+  border: none;
+  outline: none;
+  border-radius: 12px;
+  font-size: 17px;
+}
+
+.todo-input button {
+  background: #3b82f6;
+  color: white;
+  border: none;
+  border-radius: 12px;
+  padding: 15px 24px;
+  cursor: pointer;
+
+  display: flex;
+  gap: 8px;
+  align-items: center;
+
+  transition: .3s;
+}
+
+.todo-input button:hover {
+  background: #2563eb;
+}
+
+.search {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+
+  background: white;
+  color: #333;
+
+  padding: 14px 18px;
+
+  border-radius: 12px;
+
+  margin-bottom: 20px;
+}
+
+.search input {
+  border: none;
+  outline: none;
+  flex: 1;
+}
+
+.filters {
+  display: flex;
+  gap: 10px;
+
+  margin-bottom: 25px;
+}
+
+.filters button {
+  flex: 1;
+
+  padding: 12px;
+
+  border-radius: 10px;
+  border: none;
+
+  cursor: pointer;
+
+  transition: .3s;
+}
+
+.filters .active {
+  background: #3b82f6;
+  color: white;
+}
+
+.todo-card {
+  background: rgba(255,255,255,.08);
+
+  backdrop-filter: blur(12px);
+
+  border-radius: 16px;
+
+  padding: 18px;
+
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+
+  margin-bottom: 15px;
+}
+
+.todo-left {
+  display: flex;
+  gap: 15px;
+  align-items: center;
+
+  cursor: pointer;
+}
+
+.todo-left span {
+  font-size: 18px;
+}
+
+.completed {
+  text-decoration: line-through;
+  opacity: .6;
+}
+
+.done-icon {
+  color: #22c55e;
+}
+
+.circle-icon {
+  color: white;
+}
+
+.delete-btn {
+  background: #ef4444;
+  color: white;
+
+  border: none;
+
+  width: 42px;
+  height: 42px;
+
+  border-radius: 50%;
+
+  cursor: pointer;
+
+  transition: .3s;
+}
+
+.delete-btn:hover {
+  transform: scale(1.1);
+}
+
+.stats {
+  margin-top: 40px;
+
+  display: grid;
+
+  grid-template-columns: repeat(3,1fr);
+
+  gap: 20px;
+}
+
+.card {
+  background: rgba(255,255,255,.08);
+
+  backdrop-filter: blur(12px);
+
+  border-radius: 15px;
+
+  padding: 20px;
+
+  text-align: center;
+}
+
+.card h2 {
+  font-size: 32px;
+  color: #60a5fa;
+}
+
+.empty {
+  text-align: center;
+  margin-top: 50px;
+  opacity: .7;
+}
+
+@media (max-width:700px){
+
+.todo-input{
+flex-direction:column;
+}
+
+.stats{
+grid-template-columns:1fr;
+}
+
+.filters{
+flex-direction:column;
+}
+
+}
+.todo-form {
+  display: grid;
+  grid-template-columns: 2fr 1fr 1fr auto;
+  gap: 10px;
+  margin-bottom: 20px;
+}
+
+.todo-form input,
+.todo-form select {
+  padding: 12px;
+  border: none;
+  border-radius: 10px;
+}
+
+.progress-card {
+  margin: 20px 0;
+}
+
+.progress-header {
+  display: flex;
+  justify-content: space-between;
+  margin-bottom: 8px;
+}
+
+.progress {
+  width: 100%;
+  height: 12px;
+  background: #334155;
+  border-radius: 20px;
+  overflow: hidden;
+}
+
+.progress-fill {
+  height: 100%;
+  background: linear-gradient(90deg, #22c55e, #3b82f6);
+  transition: width 0.4s ease;
+}
+
+.badge {
+  display: inline-block;
+  margin-top: 8px;
+  padding: 4px 10px;
+  border-radius: 999px;
+  font-size: 12px;
+  font-weight: 600;
+}
+
+.badge.high {
+  background: #ef4444;
+  color: #fff;
+}
+
+.badge.medium {
+  background: #f59e0b;
+  color: #fff;
+}
+
+.badge.low {
+  background: #22c55e;
+  color: #fff;
+}
+
+.actions {
+  display: flex;
+  gap: 8px;
+}
+
+.actions button {
+  border: none;
+  border-radius: 8px;
+  padding: 8px 10px;
+  cursor: pointer;
+}
